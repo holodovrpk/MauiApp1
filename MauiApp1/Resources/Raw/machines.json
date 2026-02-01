@@ -1,0 +1,131 @@
+[
+  {
+    "machineId": 101,
+    "address": "София, бул. Витоша 15, Бизнес-центр А, 1 этаж",
+    "serialNumber": "SN-COF-00101",
+    "model": "CoffeeBox X2",
+    "workStatus": "Работает",
+    "stocks": [
+      {
+        "productId": 1,
+        "productName": "Кофе зерно",
+        "quantity": 1200,
+        "unit": "г",
+        "minAllowed": 300
+      },
+      {
+        "productId": 2,
+        "productName": "Сахар",
+        "quantity": 450,
+        "unit": "г",
+        "minAllowed": 200
+      },
+      {
+        "productId": 3,
+        "productName": "Стаканы 180мл",
+        "quantity": 28,
+        "unit": "шт",
+        "minAllowed": 20
+      }
+    ],
+    "maintenance": {
+      "requestId": 9001,
+      "serviceType": "Плановое",
+      "dueDate": "2026-02-05",
+      "priority": "Обычный",
+      "assignedEngineerId": 1,
+      "status": "Принята",
+      "note": {
+        "title": "Плановое ТО",
+        "text": "Проверить дозаторы, очистка кофемолки, заменить фильтр воды при необходимости.",
+        "photo": "photos/machine101_note1.jpg"
+      }
+    }
+  },
+  {
+    "machineId": 102,
+    "address": "София, ул. Александър Стамболийски 42, ТЦ 'City Mall', 2 этаж",
+    "serialNumber": "SN-COF-00102",
+    "model": "VendPro Coffee M1",
+    "workStatus": "В ремонте",
+    "stocks": [
+      {
+        "productId": 1,
+        "productName": "Кофе зерно",
+        "quantity": 650,
+        "unit": "г",
+        "minAllowed": 300
+      },
+      {
+        "productId": 4,
+        "productName": "Молоко сухое",
+        "quantity": 150,
+        "unit": "г",
+        "minAllowed": 200
+      },
+      {
+        "productId": 3,
+        "productName": "Стаканы 180мл",
+        "quantity": 12,
+        "unit": "шт",
+        "minAllowed": 20
+      }
+    ],
+    "maintenance": {
+      "requestId": 9002,
+      "serviceType": "Аварийное",
+      "dueDate": "2026-02-02",
+      "priority": "Срочный",
+      "assignedEngineerId": 2,
+      "status": "В ремонте",
+      "note": {
+        "title": "Не принимает купюры",
+        "text": "Клиенты жалуются: купюроприемник мигает, деньги возвращает. Проверить питание и модуль купюроприемника.",
+        "photo": "photos/machine102_note1.jpg"
+      }
+    }
+  },
+  {
+    "machineId": 103,
+    "address": "София, ж.к. Младост 1, ул. 'Пример' 7, офис 3, ресепшн",
+    "serialNumber": "SN-SNK-00103",
+    "model": "SnackLine S300",
+    "workStatus": "Работает",
+    "stocks": [
+      {
+        "productId": 10,
+        "productName": "Шоколадный батончик",
+        "quantity": 18,
+        "unit": "шт",
+        "minAllowed": 10
+      },
+      {
+        "productId": 11,
+        "productName": "Чипсы",
+        "quantity": 6,
+        "unit": "шт",
+        "minAllowed": 8
+      },
+      {
+        "productId": 12,
+        "productName": "Вода 0.5л",
+        "quantity": 9,
+        "unit": "шт",
+        "minAllowed": 12
+      }
+    ],
+    "maintenance": {
+      "requestId": 9003,
+      "serviceType": "Плановое",
+      "dueDate": "2026-02-10",
+      "priority": "Обычный",
+      "assignedEngineerId": 0,
+      "status": "Отклонена",
+      "note": {
+        "title": "Нет доступа в офис",
+        "text": "Нужно согласовать время визита с администратором. Доступ по пропуску.",
+        "photo": "photos/machine103_note1.jpg"
+      }
+    }
+  }
+]

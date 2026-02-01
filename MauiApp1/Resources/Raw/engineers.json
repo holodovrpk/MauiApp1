@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "fullName": "Иванов Иван Иванович",
+    "phone": "+359 88 123 4567",
+    "login": "ivanov",
+    "password": "1234"
+  },
+  {
+    "id": 2,
+    "fullName": "Петров Пётр Сергеевич",
+    "phone": "+359 88 222 3344",
+    "login": "petrov",
+    "password": "1234"
+  },
+  {
+    "id": 3,
+    "fullName": "Димитров Георги Николов",
+    "phone": "+359 88 777 9900",
+    "login": "dimitrov",
+    "password": "1234"
+  }
+]
