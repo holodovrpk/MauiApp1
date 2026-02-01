@@ -31,6 +31,16 @@ public partial class CardPage : ContentPage
         RequestsList.ItemsSource = cards;
     }
 
+    private void Button_Clicked(object sender, EventArgs e)
+    {
+
+        if ((sender as Button).BindingContext is CardItem c)
+        {
+            DisplayAlert("Клик", c.Title, "OK");
+        }
+        
+        
+    }
 }
 
 // Простая модель карточки для отображения

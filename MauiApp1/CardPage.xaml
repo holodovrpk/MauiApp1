@@ -10,13 +10,14 @@
         <CollectionView x:Name="RequestsList" Grid.Row="0">
             <CollectionView.ItemTemplate>
                 <DataTemplate>
-                    <Frame Padding="12" Margin="0,6" BorderColor="#DDD">
-                        <VerticalStackLayout Spacing="4">
+                    <Border Padding="12" Margin="10" BackgroundColor="#DDD">
+                        <VerticalStackLayout>
                             <Label Text="{Binding Title}" FontAttributes="Bold" TextColor="Black"/>
                             <Label Text="{Binding SubTitle}" FontSize="12" TextColor="Black"/>
                             <Label Text="{Binding Address}" FontSize="12" TextColor="Black"/>
+                            <Button Text="Принять" WidthRequest="100" HorizontalOptions="Start" Clicked="Button_Clicked"/>
                         </VerticalStackLayout>
-                    </Frame>
+                    </Border>
                 </DataTemplate>
             </CollectionView.ItemTemplate>
         </CollectionView>
